@@ -3,10 +3,10 @@ import os
 
 RECIPE = (
     "1) 100g coffee, coarse as sea salt. "
-    "2) Secret: sieve out dust, it turns bitter. "
+    "2) Secret: sieve out bitter dust. "
     "3) Stir in 500g cold water (1:5), 10s. "
     "4) Lid, fridge 18h. "
-    "5) Paper-filter. "
+    "5) Paper-filter, no squeeze. "
     "6) Mix 1:2 with water."
 )
 
